@@ -1,0 +1,8 @@
+weights/
+ref/
+.venv/
+logs/
+__pycache__/
+*.log
+.pytest_cache/
+LOCAL_NOTES.md
